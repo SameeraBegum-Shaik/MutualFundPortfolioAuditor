@@ -1,0 +1,3 @@
+Candidate Fund,Risk Profile,Proposed Investment,Weighted Overlap Percent,Stock Score Before,Stock Score After,Stock Score Change,Sector Score Before,Sector Score After,Sector Score Change,Unique Stocks After,Highest Stock Exposure,Highest Sector Exposure,Observation
+Axis Midcap,Moderate,20000.0,67.5,91.3748,91.3734,-0.0013999999999896318,84.53379999999999,84.5206,-0.013199999999983447,15,11.200000000000001,21.4,No improvement in both diversification metrics
+Kotak Emerging Equity,Moderate,20000.0,58.4,91.3748,91.60979999999999,0.23499999999999943,84.53379999999999,84.11219999999999,-0.421599999999998,15,11.600000000000001,22.8,Stock diversification improved; sector score declined
